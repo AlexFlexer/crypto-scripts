@@ -49,3 +49,18 @@ Full commands list can be found in the --help menu:
 
   --version              Display version information.
 ```
+
+## RSA Common Modulus Attack
+An example of RSA attack on keys sharing modulus but having different public exponents.
+
+Works only for cases when GCD(e1, e2) == 1. Uses RSA-2048, just to show that key size doesn't matter for this kind of attack.
+
+Run by simply prompting cmd from repo root:
+```
+dotnet run rsa-common-modulus-attack.cs
+```
+
+Optional to build without using the build cache:
+```
+dotnet run rsa-common-modulus-attack.cs --no-cache
+```

@@ -3,3 +3,4 @@
 !.gitignore
 !README.md
 !pkcs11-audit.cs
+!rsa-common-modulus-attack.cs
